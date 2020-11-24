@@ -3,3 +3,4 @@
 
 **Outros:**
 * Adicionar mais instituições (todas instituições com informações disponiveis já foram cadastradas, é necessario procurar novas)
+* documentação da API
